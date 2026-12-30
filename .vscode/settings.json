@@ -1,0 +1,6 @@
+{
+    "java.project.sourcePaths": [
+        "java/jvm-memory/src"
+    ],
+    "java.project.outputPath": "out/vscode"
+}
